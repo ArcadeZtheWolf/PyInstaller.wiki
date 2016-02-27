@@ -1,0 +1,12 @@
+Install Ubuntu:
+
+1. Open Terminal (ctrl+alt+t) and run  
+@git clone https://github.com/ArcadeZtheWolf/PyInstaller.git@
+@cd PyInstaller@
+@chmod +x setup.sh@
+@./setup.sh@
+2. It will say something about installing xcode command line tools, just ignore that and press enter.
+3. Done! to use PyInstaller run
+@./start.sh@
+
+Windows coming soon maybe probably not ;) 
